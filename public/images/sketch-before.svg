@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#ffffff" />
+  <rect x="48" y="48" width="1504" height="804" rx="24" fill="none" stroke="#e5e5e5" stroke-width="2" />
+  <text
+    x="800"
+    y="468"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    fill="#111111"
+    font-family="'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', system-ui, sans-serif"
+    font-size="112"
+    font-weight="800"
+    letter-spacing="-1"
+  >कुछ अंदर हैं?</text>
+</svg>
